@@ -200,6 +200,7 @@ section[id] {
   color: var(--muted);
   font-size: 15px;
   line-height: 1.9;
+ text-align: justify;
 }
 
 .hero-buttons {
@@ -369,6 +370,7 @@ section[id] {
 .research-item p {
   color: var(--muted);
   font-size: 15px;
+  text-align: justify;
 }
 
 .large-copy {
@@ -376,6 +378,7 @@ section[id] {
   font-size: 21px !important;
   line-height: 1.6;
   font-weight: 700;
+  
 }
 
 .about-values {
